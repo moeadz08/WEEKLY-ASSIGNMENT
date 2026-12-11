@@ -1,7 +1,7 @@
 try: 
     with open("transaksi_kotor.txt", "r") as file_input:
         with open("laporan_bersih.txt", "w") as file_output:
-            # tulis header
+
             file_output.write("LAPORAN TRANSAKSI BERSIH\n")
             file_output.write("=========================\n\n")
 
